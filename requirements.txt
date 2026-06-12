@@ -1,0 +1,4 @@
+openai==1.12.0
+langgraph==0.0.25
+beautifulsoup4==4.12.3
+selenium==4.18.1

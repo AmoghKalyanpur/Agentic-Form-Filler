@@ -1,0 +1,37 @@
+===================================================================
+AMOGH KALYANPUR - MASTER AUTOMATION PROFILE
+===================================================================
+
+[PERSONAL IDENTIFICATION]
+First Name: Amogh
+Last Name: Kalyanpur
+Full Name: Amogh Kalyanpur
+Gender Selection: Male
+Date of Birth: 2002-01-15
+
+[CONTACT INFORMATION]
+Email Address: amogh.kalyanpur@example.com
+Mobile Phone: +91 9876543210
+Fax Number: +91 22 98765432
+
+[PROFESSIONAL & BUSINESS DETAILS]
+Company Name: Kalyanpur Digital Solutions
+Target Job Title: Junior AI Automation Engineer
+Target Subject: Python
+Brief Biography: Specialized computer science student building automated agent architectures and multi-sensor platform systems.
+
+[GEOGRAPHIC LOCATION & BILLING ADDRESS]
+Current Postal Address: Taj East Gate Road, Agra, Uttar Pradesh, India
+Street Address Line 1: Taj East Gate Road
+Street Address Line 2: Near Eastern Gate
+Selected State: Uttar Pradesh
+Selected City: Agra
+Postal Zip Code: 282001
+Selected Country: India
+
+[PREFERENCES & SYSTEM PATHS]
+Hobbies Selection: Sports, Music
+Profile Picture Path: data/my_avatar.jpg
+Portal Username: tomsmith
+Portal Password: SuperSecretPassword!
+Confirm Password Input: SuperSecretPassword!
